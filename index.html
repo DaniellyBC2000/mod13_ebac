@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex - módulo 13 bootstrap avançado</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css" />
+    <link rel="stylesheet" href="./main.css" />
+    
+</head>
+<body>
+    <header id="header" class="sticky-top shadow-sm py-2 z-3">
+        <div class="navbar navbar-expand-lg">
+            <div class="container">
+                <h1 class="h4 fw-semibold mb-0">Mundo Pokemon</h1>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <nav class="collapse navbar-collapse justify-content-end" id="menu">
+                    <ul class="nav navbar-nav nav-pills">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#cards">Iniciais de Kanto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="#header">
+        <section id="inicio">
+            <div class="container col-12 col-md-10 col-lg-8">
+                <div class="row">
+                    <div class="col">
+                        <div id="carousel-pokemon" class="carousel carousel-fade slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active" data-bs-interval="5000">
+                                    <img class="d-block w-100" src="images/imagem_ash.jpg" alt="Ash e pokemons">
+                                    <div class="carousel-caption bg-dark bg-opacity-75 p-3 rounded-3">
+                                        <h3>Imagem Ash e pokemons</h3>
+                                    </div>
+                                </div>
+                                <div class="carousel-item" data-bs-interval="5000">
+                                    <img class="d-block w-100" src="images/imagem_pokemons.jpg" alt="pokemons diversos">
+                                    <div class="carousel-caption bg-dark bg-opacity-75 p-3 rounded-3">
+                                        <h3>Imagem Pokemons</h3>
+                                    </div>
+                                </div>
+                                <div class="carousel-item" data-bs-interval="5000">
+                                    <img class="d-block w-100" src="images/imagem_eeve.png" alt="Eevee e evoluções">
+                                    <div class="carousel-caption bg-dark bg-opacity-75 p-3 rounded-3">
+                                        <h3>Eevee evoluções</h3>
+                                    </div>
+                                </div>
+                                <div class="carousel-item" data-bs-interval="5000">
+                                    <img class="d-block w-100" src="images/imagem_evolucoes.jpg" alt="Evoluções iniciais">
+                                    <div class="carousel-caption bg-dark bg-opacity-75 p-3 rounded-3">
+                                        <h3>Imagem evoluções</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel-pokemon" data-bs-slide="prev" title="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel-pokemon" data-bs-slide="next" title="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carousel-pokemon" data-bs-slide-to="0" class="active"></button>
+                                <button type="button" data-bs-target="#carousel-pokemon" data-bs-slide-to="1"></button>
+                                <button type="button" data-bs-target="#carousel-pokemon" data-bs-slide-to="2"></button>
+                                <button type="button" data-bs-target="#carousel-pokemon" data-bs-slide-to="3"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section id="cards">
+            <h2 class="text-center fw-bold text-danger mb-4">Iniciais de Kanto e Evoluções</h2>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card">
+                            <header class="card-header"> 001 </header>
+                            <img src="images/001.png" alt="Bulbassauro">
+                            <div class="card-body">
+                                <h4 class="card-title">Bulbassauro</h4>
+                                <p class="card-text">Por algum tempo após o seu nascimento, ele utiliza os nutrientes armazenados na semente que carrega nas costas para crescer.</p>
+                                <a href="#" class="btn btn-primary">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card">
+                            <header class="card-header"> 002 </header>
+                            <img src="images/002.png" alt="Ivyssauro">
+                            <div class="card-body">
+                                <h4 class="card-title">Ivyssauro</h4>
+                                <p class="card-text">Quanto mais luz solar o Ivysaur recebe, mais força surge dentro dele, permitindo que o botão em suas costas cresça.</p>
+                                <a href="#" class="btn btn-primary">Leia mais</a>
+                            </div>    
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card">
+                            <header class="card-header"> 003 </header>
+                            <img src="images/003.png" alt="Venossauro">
+                            <div class="card-body">
+                                <h4 class="card-title">Venossauro</h4>
+                                <p class="card-text">Após um dia chuvoso, a flor em suas costas exala um aroma mais intenso. O cheiro atrai outros Pokémon.</p>
+                                <a href="#" class="btn btn-primary">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card">
+                            <header class="card-header"> 004 </header>
+                            <img src="images/004.png" alt="Charmander">
+                            <div class="card-body">
+                                <h4 class="card-title">Charmander</h4>
+                                <p class="card-text">A chama em sua cauda revela a força de sua energia vital. Se o Charmander estiver fraco, a chama também arde de forma fraca.</p>
+                                <a href="#" class="btn btn-primary">Leia mais</a>
+                            </div>    
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card">
+                            <header class="card-header"> 005 </header>
+                            <img src="images/005.png" alt="Charmeleon">
+                            <div class="card-body">
+                                <h4 class="card-title">Charmeleon</h4>
+                                <p class="card-text">Ao balançar sua cauda em chamas, a temperatura ao seu redor sobe cada vez mais, atormentando seus oponentes.</p>
+                                <a href="#" class="btn btn-primary">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card">
+                            <header class="card-header"> 006 </header>
+                            <img src="images/006.png" alt="Charizard">
+                            <div class="card-body">
+                                <h4 class="card-title">Charizard</h4>
+                                <p class="card-text">Suas asas podem levar este Pokémon a uma altitude de quase 4.600 pés (1,40km). Ele expele fogo a temperaturas muito elevadas.</p>
+                                <a href="#" class="btn btn-primary">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card">
+                            <header class="card-header"> 007 </header>
+                            <img src="images/007.png" alt="Squirtle">
+                            <div class="card-body">
+                                <h4 class="card-title">Squirtle</h4>
+                                <p class="card-text">Após o nascimento, suas costas incham e endurecem, formando uma carapaça. Ele expele uma espuma potente pela boca.</p>
+                                <a href="#" class="btn btn-primary">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card">
+                            <header class="card-header"> 008 </header>
+                            <img src="images/008.png" alt="Wartortle">
+                            <div class="card-body">
+                                <h4 class="card-title">Wartortle</h4>
+                                <p class="card-text">A cauda longa e peluda de Wartortle é um símbolo de longevidade; por isso, esse Pokémon é bastante popular entre as pessoas mais velhas.</p>
+                                <a href="#" class="btn btn-primary">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card">
+                            <header class="card-header"> 009 </header>
+                            <img src="images/009.png" alt="Blastoise">
+                            <div class="card-body">
+                                <h4 class="card-title">Blastoise</h4>
+                                <p class="card-text">Ele esmaga seu oponente sob seu corpo pesado para fazê-lo desmaiar. Em uma situação de aperto, ele se recolhe para dentro de sua carapaça.</p>
+                                <a href="#" class="btn btn-primary">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>    
+    </section>
+</div>
+     
+    <script src="lib/bootstrap.bundle.min.js"></script>
+</body>
+</html>
